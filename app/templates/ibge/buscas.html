@@ -1,0 +1,35 @@
+{# templates/index.html #}
+{% extends "layout_main.html" %}
+
+{% block title %}IBGE{% endblock %}
+
+{% block nav %}{% endblock %}
+
+{% block content %}
+    <h2>Olar</h2>
+
+    <div>
+        <form method="POST">
+            <label>Ano</label>
+            <input type="text" name="ano" inputmode="numeric" pattern="[0-9]*" required>
+
+            <label>UF</label>
+            <input type="text" name="uf_codigo" inputmode="numeric" pattern="[0-9]*" required>
+
+            <label>Sexo</label>
+            <select name="sexo">
+                <option value="">Todos</option>
+                <option value="1">Masculino</option>
+                <option value="2">Feminino</option>
+            </select>
+
+            <label>Idade Inicial</label>
+            <input type="text" name="idade_inicial" inputmode="numeric" pattern="[0-9]*">
+
+            <label>Idade Final</label>
+            <input type="text" name="idade_final" inputmode="numeric" pattern="[0-9]*">
+
+            <button type="submit">Download</button>
+        </form>
+    </div>
+{% endblock %}

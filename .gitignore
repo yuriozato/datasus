@@ -1,0 +1,8 @@
+.env
+
+data/*.db
+
+IBGE/*
+
+__pycache__/
+*.pyc
